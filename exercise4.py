@@ -60,6 +60,8 @@ def group_by_priority(tickets: list[Ticket]) -> dict[str, list[Ticket]]:
 def sort_by_created_date(tickets: list[Ticket]) -> list[Ticket]:
     return sorted(tickets, key=lambda ticket: ticket.created_date)
 
+#function calling started
+
 open_ticket = get_open_tickets(tickets)
 
 for ticket in open_ticket:
